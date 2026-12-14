@@ -64,4 +64,4 @@ go vet ./...
 
 ## Infrastructure for cooperation
 
-The [five-project exercise](https://github.com/WillBeebe/casus#run-the-five-project-exercise) combines Tessera, Forma, Portus, Testis and Casus through local commands and files. Each experiment can run separately. The [ecosystem roadmap](https://github.com/WillBeebe/nexum/blob/main/docs/ECOSYSTEM_ROADMAP.md) describes the wider effort.
+The [five-project exercise](https://github.com/WillBeebe/casus#run-the-five-project-exercise) combines two Tier 1 tools (Testis and Portus) with three experiments (Tessera, Forma and Casus). Each project can run separately. The [ecosystem roadmap](https://github.com/WillBeebe/nexum/blob/main/docs/ECOSYSTEM_ROADMAP.md) describes the wider effort.
