@@ -1,5 +1,7 @@
 # Tessera
 
+**Moved to [Testis](https://github.com/WillBeebe/testis/tree/main/tessera).** Build with `go build ./cmd/tessera` from Testis and import `github.com/WillBeebe/testis/tessera` in new code. This checkout preserves the original implementation, version pins, fixtures and command examples for historical use.
+
 Tessera is an offline pairing experiment for two operators who want to compare their work. It records which public identity belongs to the owner and which belongs to the independent witness. A verifier can check the exact same pairing before using it in Testis.
 
 ## Try it
