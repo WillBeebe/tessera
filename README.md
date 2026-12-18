@@ -1,6 +1,11 @@
+> [!IMPORTANT]
+> **Archived.** This repository is archived and superseded by **[catena-kit/speculum](https://github.com/WillBeebe/catena-kit/tree/main/speculum)** (which absorbs `tessera`, `forma`, and `testis`).
+> The five-project conformance drill now lives in **[catena/conformance](https://github.com/WillBeebe/catena/tree/main/conformance)**.
+> Historical Go module pins (`github.com/WillBeebe/tessera`), fixtures, and command examples remain preserved read-only for reproducibility.
+
 # Tessera
 
-**Moved to [Testis](https://github.com/WillBeebe/testis/tree/main/tessera).** Build with `go build ./cmd/tessera` from Testis and import `github.com/WillBeebe/testis/tessera` in new code. This checkout preserves the original implementation, version pins, fixtures and command examples for historical use.
+**Superseded by [catena-kit/speculum](https://github.com/WillBeebe/catena-kit/tree/main/speculum)** (previously moved to [Testis](https://github.com/WillBeebe/testis/tree/main/tessera)). Build with `go build ./cmd/tessera` from `catena-kit/speculum` and import `github.com/WillBeebe/catena-kit/speculum/tessera` in new code. This checkout preserves the original implementation, historical Go module pins, fixtures, and command examples for reproducibility.
 
 Tessera is an offline pairing experiment for two operators who want to compare their work. It records which public identity belongs to the owner and which belongs to the independent witness. A verifier can check the exact same pairing before using it in Testis.
 
